@@ -102,7 +102,13 @@ A technical book focused on applied econometrics.
 
 - **pyderivatives**  
   https://github.com/Julian-Beatty/Pyderivatives/tree/main  
-  A Modern Toolkit for Option Pricing, Densities, and Econometric Analysis   
+  A Modern Toolkit for Option Pricing, Densities, and Econometric Analysis
+
+- **dofile**
+  https://github.com/jeffzyliu/dofile
+  Run Stata-syntax .do files without a Stata license: in your browser, on the command line,<br>
+  or from an AI agent over MCP. 
+  
 
 ---
 
@@ -272,7 +278,9 @@ The seminal work on EMH by Nobel's Prize Eugene Fama.
    https://robomacro.com/  
    Daily macro research, quant strategy tools, equity screeners, and intelligence feeds.
    
-  
+- **Bloomberg Terminal Emulator with Gloom**
+  https://term.gloom.sh/
+  Bloomberg Terminal Emulator with many options and features.  
 
 ---
 
