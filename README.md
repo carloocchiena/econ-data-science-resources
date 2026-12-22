@@ -61,16 +61,16 @@ Fascinating insights into the hedge fund traders who consistently outperform the
   Financial derivatives logic and underlying mathematical foundations.
 
 - **Mathematics of Data Science - A. Bandeira et al.**  
-Technical Data Science book from ETH research pool.  
+  Technical Data Science book from ETH research pool.  
 
 - **Introduction to the Physics of the Economy and Finance -JP Da Cruz**  
-Provides the bases for physics student to understand financial markets and why they exist.  
-Offers a comprehensive approach to the mathematical tools used in finance; their strengths and weaknesses.  
-Looks at markets and economy as physics systems by their own right.
+  Provides the bases for physics student to understand financial markets and why they exist.  
+  Offers a comprehensive approach to the mathematical tools used in finance; their strengths and weaknesses.  
+  Looks at markets and economy as physics systems by their own right.
 
 - **From Econometrics to Deep Learning with R and Python - Dr. Abdelkader Metales**   
-https://book.metalesaek.com/ (free digital reading copy)  
-A technical book focused on applied econometrics.  
+  https://book.metalesaek.com/ (free digital reading copy)  
+  A technical book focused on applied econometrics.  
 
 ---
 
@@ -104,10 +104,10 @@ A technical book focused on applied econometrics.
   https://github.com/Julian-Beatty/Pyderivatives/tree/main  
   A Modern Toolkit for Option Pricing, Densities, and Econometric Analysis
 
-- **dofile**
-  https://github.com/jeffzyliu/dofile
+- **dofile**  
+  https://github.com/jeffzyliu/dofile  
   Run Stata-syntax .do files without a Stata license: in your browser, on the command line,<br>
-  or from an AI agent over MCP. 
+  or from an AI agent over MCP.    
   
 
 ---
@@ -151,7 +151,7 @@ Physics.
   Introduction of modern portfolio theory and mean-variance optimization.  
 
 - **Efficient Capital Markets: A Review of Theory and Empirical Work - Eugene Fama (1970)**  
-The seminal work on EMH by Nobel's Prize Eugene Fama.   
+  The seminal work on EMH by Nobel's Prize Eugene Fama.   
 
 ---
 
@@ -278,9 +278,9 @@ The seminal work on EMH by Nobel's Prize Eugene Fama.
    https://robomacro.com/  
    Daily macro research, quant strategy tools, equity screeners, and intelligence feeds.
    
-- **Bloomberg Terminal Emulator with Gloom**
-  https://term.gloom.sh/
-  Bloomberg Terminal Emulator with many options and features.  
+- **Bloomberg Terminal Emulator with Gloom**  
+  https://term.gloom.sh/  
+  Bloomberg Terminal Emulator with many options and features.    
 
 ---
 
